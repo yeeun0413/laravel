@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #ffc552;
+        font-family: ArialMT, Arial;
+        font-size: 30.79px;
+        letter-spacing: -.02em;
+      }
+
+      .cls-2 {
+        fill: none;
+        stroke: #ffc552;
+        stroke-linecap: round;
+        stroke-miterlimit: 10;
+        stroke-width: 1.5px;
+      }
+    </style>
+  </defs>
+  <g>
+    <g>
+      <path class="cls-2" d="m27.38,82.34s14.69-10.68.16-23.69"/>
+      <path class="cls-2" d="m55,58.79s-14.69,10.68-.16,23.69"/>
+      <g>
+        <line class="cls-2" x1="28.83" y1="63.15" x2="32.68" y2="60.91"/>
+        <line class="cls-2" x1="31.3" y1="67.86" x2="35.65" y2="66.92"/>
+        <line class="cls-2" x1="31.2" y1="73.21" x2="35.46" y2="74.49"/>
+        <line class="cls-2" x1="28.51" y1="78.2" x2="32.08" y2="80.86"/>
+        <line class="cls-2" x1="53.55" y1="77.88" x2="49.7" y2="80.12"/>
+        <line class="cls-2" x1="51.08" y1="73.17" x2="46.73" y2="74.1"/>
+        <circle class="cls-2" cx="41.27" cy="70.59" r="18.2"/>
+        <line class="cls-2" x1="51.19" y1="67.82" x2="46.92" y2="66.54"/>
+        <line class="cls-2" x1="53.87" y1="62.82" x2="50.3" y2="60.16"/>
+      </g>
+    </g>
+    <polygon class="cls-2" points="62.3 147.61 20.24 147.61 24.74 126.93 57.8 126.93 62.3 147.61"/>
+    <path class="cls-2" d="m56.29,80.86s3.53,20.87-22.93,46.04c-.02.02-.05.03-.08.03h-6.83c-.12,0-.16-.15-.07-.22,2.25-1.48,14.61-4.87,14.89-37.93"/>
+    <path class="cls-2" d="m28.83,83.85s10.89,22.07-2.45,42.87"/>
+    <path class="cls-2" d="m49.7,106.8s-3,14.07,6.75,19.91"/>
+  </g>
+  <text class="cls-1" transform="translate(69.99 84.12)"><tspan x="0" y="0">Skills</tspan><tspan x="0" y="24.1">baseball</tspan><tspan x="0" y="48.19">park</tspan></text>
+</svg>

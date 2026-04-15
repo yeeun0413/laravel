@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: none;
+        stroke: #ffc552;
+        stroke-linecap: round;
+        stroke-miterlimit: 10;
+        stroke-width: 3px;
+      }
+
+      .cls-2 {
+        fill: #ffc552;
+        font-family: Arial-BoldMT, Arial;
+        font-size: 60.5px;
+        font-weight: 700;
+        letter-spacing: -.07em;
+      }
+    </style>
+  </defs>
+  <g>
+    <path class="cls-1" d="m45.17,95.42s54.24,8.57,50.99-50.31"/>
+    <path class="cls-1" d="m154.57,104.13s-54.24-8.57-50.99,50.31"/>
+    <g>
+      <line class="cls-1" x1="89.31" y1="57.49" x2="102.33" y2="60.94"/>
+      <line class="cls-1" x1="84.51" y1="72.84" x2="95.82" y2="80.16"/>
+      <line class="cls-1" x1="72.86" y1="84.06" x2="79.25" y2="95.92"/>
+      <line class="cls-1" x1="56.43" y1="89" x2="58.4" y2="102.32"/>
+      <line class="cls-1" x1="110.66" y1="141.84" x2="97.64" y2="138.39"/>
+      <line class="cls-1" x1="115.46" y1="126.49" x2="104.15" y2="119.17"/>
+      <circle class="cls-1" cx="100" cy="100" r="55.01"/>
+      <line class="cls-1" x1="127.11" y1="115.27" x2="120.72" y2="103.42"/>
+      <line class="cls-1" x1="143.54" y1="110.34" x2="141.57" y2="97.01"/>
+    </g>
+  </g>
+  <text class="cls-2" transform="translate(84.14 119.83)"><tspan x="0" y="0">1</tspan></text>
+</svg>
